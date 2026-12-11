@@ -158,7 +158,7 @@ Top Attackers
 
 ## 👨‍💻 Author
 
-**Navanil Das**
+**Rishav kumar**
 
-- GitHub: [https://github.com/navanil-das](https://github.com/navanil-das)
-- LinkedIn: [https://linkedin.com/in/navanil-das](https://www.linkedin.com/in/navanil-das-83ba41296/)
+- GitHub: [https://github.com/Rishav4994](https://github.com/Rishav4994)
+- LinkedIn: [https://www.linkedin.com/in/rishav-kumar-a46579304/](https://www.linkedin.com/in/rishav-kumar-a46579304/)
